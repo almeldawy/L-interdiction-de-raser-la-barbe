@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.lihya",
+  "appName": "Raser la barbe",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}

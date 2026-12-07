@@ -1,0 +1,11 @@
+{
+  "name": "lihya-apk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Application Android de « Tahrîm halq al-lihâ – L'interdiction de raser la barbe », construite à partir du site",
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/cli": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  }
+}
